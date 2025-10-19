@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -26,4 +27,50 @@ button {
 
 a {
   text-decoration: none;
+=======
+/* Card Popup Animation */
+@keyframes cardPopup {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-25px) scale(1.05);
+  }
+  100% {
+    transform: translateY(-20px) scale(1.1);
+  }
+}
+
+.animate-popup {
+  animation: cardPopup 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Enhanced Card Glow */
+@keyframes cardGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(178, 230, 59, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 20px rgba(178, 230, 59, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(178, 230, 59, 0);
+  }
+}
+
+.animate-card-glow {
+  animation: cardGlow 2s infinite;
+}
+
+/* Perspective */
+.perspective {
+  perspective: 1000px;
+  transform-style: preserve-3d;
+}
+
+/* Smooth transitions for all elements */
+.card-transition {
+  transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+>>>>>>> 84f5d73cf25e4406f84245b7643421fea5544690
 }
